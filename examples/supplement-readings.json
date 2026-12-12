@@ -1,0 +1,6 @@
+{
+  "readings": [
+    {"key": "k58r1", "train_id": "K58", "axle_id": "ax3", "source": "retest", "value": "81", "sensor_revision": 4, "evidence_revision": 2},
+    {"key": "k58r2", "train_id": "K58", "axle_id": "ax3", "source": "retest", "value": "81", "sensor_revision": 4, "evidence_revision": 2}
+  ]
+}

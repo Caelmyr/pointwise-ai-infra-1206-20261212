@@ -1,0 +1,15 @@
+{
+  "readings": [
+    {"key": "k27p1", "train_id": "K27", "axle_id": "ax1", "source": "primary", "value": "86", "sensor_revision": 4},
+    {"key": "k27p2", "train_id": "K27", "axle_id": "ax1", "source": "primary", "value": "87", "sensor_revision": 4},
+    {"key": "k27r1", "train_id": "K27", "axle_id": "ax1", "source": "retest", "value": "78", "sensor_revision": 4},
+    {"key": "k27r2", "train_id": "K27", "axle_id": "ax1", "source": "retest", "value": "78", "sensor_revision": 4},
+    {"key": "k41p1", "train_id": "K41", "axle_id": "ax2", "source": "primary", "value": "93", "sensor_revision": 4},
+    {"key": "k41p2", "train_id": "K41", "axle_id": "ax2", "source": "primary", "value": "94", "sensor_revision": 4},
+    {"key": "k41r1", "train_id": "K41", "axle_id": "ax2", "source": "retest", "value": "93", "sensor_revision": 4},
+    {"key": "k41r2", "train_id": "K41", "axle_id": "ax2", "source": "retest", "value": "94", "sensor_revision": 4},
+    {"key": "k58p1", "train_id": "K58", "axle_id": "ax3", "source": "primary", "value": "91", "sensor_revision": 4},
+    {"key": "k58p2", "train_id": "K58", "axle_id": "ax3", "source": "primary", "value": "92", "sensor_revision": 4},
+    {"key": "k58-mask", "train_id": "K58", "axle_id": "ax3", "source": "retest", "value": "99", "sensor_revision": 4, "valid": false}
+  ]
+}
