@@ -1,0 +1,1217 @@
+{
+  "accepted_dispatches": [
+    {
+      "case": "apply-k27-calibration-g1",
+      "order_id": "244d3a8edb7cd59e30192be2213321a248318a38ecac381eccb650ac5d34a4cf",
+      "receipt": {
+        "axle_id": "ax1",
+        "installed_sensor_revision": 4,
+        "order_id": "244d3a8edb7cd59e30192be2213321a248318a38ecac381eccb650ac5d34a4cf",
+        "plan_generation": 1,
+        "plan_id": "d5334b07a4a2bb4948fcda60d0ffe6da08f83f6ecd3b30af8c2f64fc51bb8969",
+        "receipt_id": "cb15b683524b565e702627224ce66d077191ba7fd084ef25b1dfdce2a66ea261",
+        "train_id": "K27"
+      },
+      "request": {
+        "axle_id": "ax1",
+        "installed_sensor_revision": 4,
+        "order_id": "244d3a8edb7cd59e30192be2213321a248318a38ecac381eccb650ac5d34a4cf",
+        "plan_generation": 1,
+        "train_id": "K27"
+      }
+    },
+    {
+      "case": "apply-k41-60-limit-g1",
+      "order_id": "5a2e5f94514389a447e80f745a6003a8351772d9ee6611d118f6ddbc364d991d",
+      "receipt": {
+        "axle_id": "ax2",
+        "installed_sensor_revision": 4,
+        "order_id": "5a2e5f94514389a447e80f745a6003a8351772d9ee6611d118f6ddbc364d991d",
+        "plan_generation": 1,
+        "plan_id": "d5334b07a4a2bb4948fcda60d0ffe6da08f83f6ecd3b30af8c2f64fc51bb8969",
+        "receipt_id": "b2fee285138840b1898c4742b246ee73b8e55e8fbdb4c132efe34fe50c5a2f33",
+        "train_id": "K41"
+      },
+      "request": {
+        "axle_id": "ax2",
+        "installed_sensor_revision": 4,
+        "order_id": "5a2e5f94514389a447e80f745a6003a8351772d9ee6611d118f6ddbc364d991d",
+        "plan_generation": 1,
+        "train_id": "K41"
+      }
+    },
+    {
+      "case": "apply-k58-inspection-stop-g1",
+      "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53",
+      "receipt": {
+        "axle_id": "ax3",
+        "installed_sensor_revision": 4,
+        "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53",
+        "plan_generation": 1,
+        "plan_id": "d5334b07a4a2bb4948fcda60d0ffe6da08f83f6ecd3b30af8c2f64fc51bb8969",
+        "receipt_id": "8713d5cbbe118b927c81c2f5b0a38cbf4d6f7274a4eba02b80015d4f8e8be13b",
+        "train_id": "K58"
+      },
+      "request": {
+        "axle_id": "ax3",
+        "installed_sensor_revision": 4,
+        "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53",
+        "plan_generation": 1,
+        "train_id": "K58"
+      }
+    },
+    {
+      "case": "apply-g2-k27-calibration",
+      "order_id": "e6805a3869dc82adbf01647d54ea378df30b28f8e119a1c4a92982f84f8c5db0",
+      "receipt": {
+        "axle_id": "ax1",
+        "installed_sensor_revision": 4,
+        "order_id": "e6805a3869dc82adbf01647d54ea378df30b28f8e119a1c4a92982f84f8c5db0",
+        "plan_generation": 2,
+        "plan_id": "fb6bf19bfd604c4a9d0034cdbc42ac4bc2ccb1b3f1347ce23db3dda4ba9fb1c2",
+        "receipt_id": "fb0249075080d93738909bfc2a7ee4d8e34d199fd420b3a5c01d8e1703b224c3",
+        "train_id": "K27"
+      },
+      "request": {
+        "axle_id": "ax1",
+        "installed_sensor_revision": 4,
+        "order_id": "e6805a3869dc82adbf01647d54ea378df30b28f8e119a1c4a92982f84f8c5db0",
+        "plan_generation": 2,
+        "train_id": "K27"
+      }
+    },
+    {
+      "case": "apply-g2-k41-60",
+      "order_id": "3c527d5fe4d908072accc03245fdc41280dc44bdc4f7a81860b4ce4d9924aa4d",
+      "receipt": {
+        "axle_id": "ax2",
+        "installed_sensor_revision": 4,
+        "order_id": "3c527d5fe4d908072accc03245fdc41280dc44bdc4f7a81860b4ce4d9924aa4d",
+        "plan_generation": 2,
+        "plan_id": "fb6bf19bfd604c4a9d0034cdbc42ac4bc2ccb1b3f1347ce23db3dda4ba9fb1c2",
+        "receipt_id": "765225f0233e2d3eed5de568af4ab8d0b25c3f64ec16505f4b4a23b9a8b68173",
+        "train_id": "K41"
+      },
+      "request": {
+        "axle_id": "ax2",
+        "installed_sensor_revision": 4,
+        "order_id": "3c527d5fe4d908072accc03245fdc41280dc44bdc4f7a81860b4ce4d9924aa4d",
+        "plan_generation": 2,
+        "train_id": "K41"
+      }
+    },
+    {
+      "case": "apply-g2-k58-calibration",
+      "order_id": "c17ba5cb94aa4f39e960281a964a0595d88be797a66e137e2b3c88043694851c",
+      "receipt": {
+        "axle_id": "ax3",
+        "installed_sensor_revision": 4,
+        "order_id": "c17ba5cb94aa4f39e960281a964a0595d88be797a66e137e2b3c88043694851c",
+        "plan_generation": 2,
+        "plan_id": "fb6bf19bfd604c4a9d0034cdbc42ac4bc2ccb1b3f1347ce23db3dda4ba9fb1c2",
+        "receipt_id": "13fd6353b2e59abf1fdb5770fcf112f864ad3c646d997fb626d69451690c6565",
+        "train_id": "K58"
+      },
+      "request": {
+        "axle_id": "ax3",
+        "installed_sensor_revision": 4,
+        "order_id": "c17ba5cb94aa4f39e960281a964a0595d88be797a66e137e2b3c88043694851c",
+        "plan_generation": 2,
+        "train_id": "K58"
+      }
+    }
+  ],
+  "all_checks": true,
+  "checks": [
+    {
+      "detail": {
+        "digest": "0d1ef70bb8ff4ea036a2b9231d6fa56de5e84bcc8146a83f72bc44a85f3e9282",
+        "inserted": 11,
+        "rejected": [],
+        "replayed": 1
+      },
+      "name": "early-resend-counted-once",
+      "ok": true
+    },
+    {
+      "detail": {
+        "digest": "0d1ef70bb8ff4ea036a2b9231d6fa56de5e84bcc8146a83f72bc44a85f3e9282",
+        "inserted": 11,
+        "rejected": [],
+        "replayed": 1
+      },
+      "name": "early-inserted-unique",
+      "ok": true
+    },
+    {
+      "detail": {
+        "K27/ax1": "sensor-drift",
+        "K41/ax2": "bearing-hot",
+        "K58/ax3": "insufficient-retest"
+      },
+      "name": "k27-drift-at-blind-phase",
+      "ok": true
+    },
+    {
+      "detail": {
+        "K27/ax1": "sensor-drift",
+        "K41/ax2": "bearing-hot",
+        "K58/ax3": "insufficient-retest"
+      },
+      "name": "k41-hot-at-blind-phase",
+      "ok": true
+    },
+    {
+      "detail": {
+        "K27/ax1": "sensor-drift",
+        "K41/ax2": "bearing-hot",
+        "K58/ax3": "insufficient-retest"
+      },
+      "name": "k58-blind-at-blind-phase",
+      "ok": true
+    },
+    {
+      "detail": [
+        {
+          "key": "k58-mask",
+          "reason": "masked"
+        }
+      ],
+      "name": "masked-slot-isolated",
+      "ok": true
+    },
+    {
+      "detail": null,
+      "name": "g1-active-blind-mode",
+      "ok": true
+    },
+    {
+      "detail": null,
+      "name": "g1-bind-section-rule-digest",
+      "ok": true
+    },
+    {
+      "detail": [
+        "calibration",
+        "axle-speed-limit",
+        "inspection-stop"
+      ],
+      "name": "g1-three-targeted-orders",
+      "ok": true
+    },
+    {
+      "detail": null,
+      "name": "g1-k41-is-60-only-for-ax2",
+      "ok": true
+    },
+    {
+      "detail": null,
+      "name": "g1-k58-is-inspection-stop",
+      "ok": true
+    },
+    {
+      "detail": null,
+      "name": "g1-orders-bind-revision-4",
+      "ok": true
+    },
+    {
+      "detail": "unknown-order",
+      "name": "g1:unknown-order",
+      "ok": true
+    },
+    {
+      "detail": "wrong-axle-scope",
+      "name": "g1:wrong-axle-scope",
+      "ok": true
+    },
+    {
+      "detail": "stale-sensor-revision",
+      "name": "g1:stale-sensor-revision",
+      "ok": true
+    },
+    {
+      "detail": "plan-generation-mismatch",
+      "name": "g1:request-generation-points-elsewhere",
+      "ok": true
+    },
+    {
+      "detail": "work-order-applied",
+      "name": "g1:apply-k27-calibration-g1",
+      "ok": true
+    },
+    {
+      "detail": "work-order-applied",
+      "name": "g1:apply-k41-60-limit-g1",
+      "ok": true
+    },
+    {
+      "detail": "work-order-applied",
+      "name": "g1:apply-k58-inspection-stop-g1",
+      "ok": true
+    },
+    {
+      "detail": "order-already-consumed",
+      "name": "g1:repeat-k41-g1",
+      "ok": true
+    },
+    {
+      "detail": null,
+      "name": "supplement-inserted-two",
+      "ok": true
+    },
+    {
+      "detail": null,
+      "name": "supplement-full-resend-idempotent",
+      "ok": true
+    },
+    {
+      "detail": {
+        "K27/ax1": "sensor-drift",
+        "K41/ax2": "bearing-hot",
+        "K58/ax3": "sensor-drift"
+      },
+      "name": "k27-still-drift",
+      "ok": true
+    },
+    {
+      "detail": {
+        "K27/ax1": "sensor-drift",
+        "K41/ax2": "bearing-hot",
+        "K58/ax3": "sensor-drift"
+      },
+      "name": "k41-still-hot-60",
+      "ok": true
+    },
+    {
+      "detail": {
+        "K27/ax1": "sensor-drift",
+        "K41/ax2": "bearing-hot",
+        "K58/ax3": "sensor-drift"
+      },
+      "name": "k58-resolved-as-drift-needs-calibration",
+      "ok": true
+    },
+    {
+      "detail": null,
+      "name": "all-targets-diagnosed",
+      "ok": true
+    },
+    {
+      "detail": null,
+      "name": "ordering-batching-invariance",
+      "ok": true
+    },
+    {
+      "detail": {
+        "g1": 1,
+        "g2": 2
+      },
+      "name": "g2-new-generation",
+      "ok": true
+    },
+    {
+      "detail": null,
+      "name": "g2-mode-per-axle-no-blind",
+      "ok": true
+    },
+    {
+      "detail": null,
+      "name": "g2-k27-calibration",
+      "ok": true
+    },
+    {
+      "detail": null,
+      "name": "g2-k41-60-retained",
+      "ok": true
+    },
+    {
+      "detail": null,
+      "name": "g2-k58-calibration-replaces-stop",
+      "ok": true
+    },
+    {
+      "detail": null,
+      "name": "g2-distinct-order-ids-from-g1",
+      "ok": true
+    },
+    {
+      "detail": null,
+      "name": "signal-state-current-is-g2",
+      "ok": true
+    },
+    {
+      "detail": "plan-superseded",
+      "name": "g2:old-g1-k58-stop-after-new-plan",
+      "ok": true
+    },
+    {
+      "detail": "plan-superseded",
+      "name": "g2:old-g1-k41-limit-after-new-plan",
+      "ok": true
+    },
+    {
+      "detail": "stale-sensor-revision",
+      "name": "g2:g2-k58-stale-field-revision",
+      "ok": true
+    },
+    {
+      "detail": "wrong-axle-scope",
+      "name": "g2:g2-k27-wrong-axle",
+      "ok": true
+    },
+    {
+      "detail": "plan-generation-mismatch",
+      "name": "g2:g2-k41-request-with-old-generation",
+      "ok": true
+    },
+    {
+      "detail": "work-order-applied",
+      "name": "g2:apply-g2-k27-calibration",
+      "ok": true
+    },
+    {
+      "detail": "work-order-applied",
+      "name": "g2:apply-g2-k41-60",
+      "ok": true
+    },
+    {
+      "detail": "work-order-applied",
+      "name": "g2:apply-g2-k58-calibration",
+      "ok": true
+    },
+    {
+      "detail": "order-already-consumed",
+      "name": "g2:repeat-g2-k58",
+      "ok": true
+    },
+    {
+      "detail": "plan-superseded",
+      "name": "contrast:open-old-plan-stop-after-supersession",
+      "ok": true
+    },
+    {
+      "detail": "work-order-applied",
+      "name": "contrast:current-new-calibration-accepted",
+      "ok": true
+    },
+    {
+      "detail": "plan-generation-mismatch",
+      "name": "contrast:current-order-with-old-request-generation",
+      "ok": true
+    },
+    {
+      "detail": "plan-superseded",
+      "name": "contrast:old-stop-still-open-and-still-superseded",
+      "ok": true
+    },
+    {
+      "detail": {
+        "g1": 1,
+        "g2": 2
+      },
+      "name": "generations-advanced",
+      "ok": true
+    }
+  ],
+  "db_path": "/tmp/tmp.Ab26UR4n3I/fault-replay.db",
+  "dispatch_contrast_generation_one": [
+    {
+      "actual": {
+        "accepted": false,
+        "order_id": "order-id-that-does-not-exist",
+        "reason": "unknown-order",
+        "receipt": null
+      },
+      "case": "unknown-order",
+      "expected_reason": "unknown-order",
+      "ok": true,
+      "request": {
+        "axle_id": "ax2",
+        "installed_sensor_revision": 4,
+        "order_id": "order-id-that-does-not-exist",
+        "plan_generation": 1,
+        "train_id": "K41"
+      }
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "order_id": "5a2e5f94514389a447e80f745a6003a8351772d9ee6611d118f6ddbc364d991d",
+        "reason": "wrong-axle-scope",
+        "receipt": null
+      },
+      "case": "wrong-axle-scope",
+      "expected_reason": "wrong-axle-scope",
+      "ok": true,
+      "request": {
+        "axle_id": "ax3",
+        "installed_sensor_revision": 4,
+        "order_id": "5a2e5f94514389a447e80f745a6003a8351772d9ee6611d118f6ddbc364d991d",
+        "plan_generation": 1,
+        "train_id": "K58"
+      }
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "order_id": "244d3a8edb7cd59e30192be2213321a248318a38ecac381eccb650ac5d34a4cf",
+        "reason": "stale-sensor-revision",
+        "receipt": null
+      },
+      "case": "stale-sensor-revision",
+      "expected_reason": "stale-sensor-revision",
+      "ok": true,
+      "request": {
+        "axle_id": "ax1",
+        "installed_sensor_revision": 3,
+        "order_id": "244d3a8edb7cd59e30192be2213321a248318a38ecac381eccb650ac5d34a4cf",
+        "plan_generation": 1,
+        "train_id": "K27"
+      }
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53",
+        "reason": "plan-generation-mismatch",
+        "receipt": null
+      },
+      "case": "request-generation-points-elsewhere",
+      "expected_reason": "plan-generation-mismatch",
+      "ok": true,
+      "request": {
+        "axle_id": "ax3",
+        "installed_sensor_revision": 4,
+        "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53",
+        "plan_generation": 2,
+        "train_id": "K58"
+      }
+    },
+    {
+      "actual": {
+        "accepted": true,
+        "order_id": "244d3a8edb7cd59e30192be2213321a248318a38ecac381eccb650ac5d34a4cf",
+        "reason": "work-order-applied",
+        "receipt": {
+          "axle_id": "ax1",
+          "installed_sensor_revision": 4,
+          "order_id": "244d3a8edb7cd59e30192be2213321a248318a38ecac381eccb650ac5d34a4cf",
+          "plan_generation": 1,
+          "plan_id": "d5334b07a4a2bb4948fcda60d0ffe6da08f83f6ecd3b30af8c2f64fc51bb8969",
+          "receipt_id": "cb15b683524b565e702627224ce66d077191ba7fd084ef25b1dfdce2a66ea261",
+          "train_id": "K27"
+        }
+      },
+      "case": "apply-k27-calibration-g1",
+      "expected_reason": "work-order-applied",
+      "ok": true,
+      "request": {
+        "axle_id": "ax1",
+        "installed_sensor_revision": 4,
+        "order_id": "244d3a8edb7cd59e30192be2213321a248318a38ecac381eccb650ac5d34a4cf",
+        "plan_generation": 1,
+        "train_id": "K27"
+      }
+    },
+    {
+      "actual": {
+        "accepted": true,
+        "order_id": "5a2e5f94514389a447e80f745a6003a8351772d9ee6611d118f6ddbc364d991d",
+        "reason": "work-order-applied",
+        "receipt": {
+          "axle_id": "ax2",
+          "installed_sensor_revision": 4,
+          "order_id": "5a2e5f94514389a447e80f745a6003a8351772d9ee6611d118f6ddbc364d991d",
+          "plan_generation": 1,
+          "plan_id": "d5334b07a4a2bb4948fcda60d0ffe6da08f83f6ecd3b30af8c2f64fc51bb8969",
+          "receipt_id": "b2fee285138840b1898c4742b246ee73b8e55e8fbdb4c132efe34fe50c5a2f33",
+          "train_id": "K41"
+        }
+      },
+      "case": "apply-k41-60-limit-g1",
+      "expected_reason": "work-order-applied",
+      "ok": true,
+      "request": {
+        "axle_id": "ax2",
+        "installed_sensor_revision": 4,
+        "order_id": "5a2e5f94514389a447e80f745a6003a8351772d9ee6611d118f6ddbc364d991d",
+        "plan_generation": 1,
+        "train_id": "K41"
+      }
+    },
+    {
+      "actual": {
+        "accepted": true,
+        "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53",
+        "reason": "work-order-applied",
+        "receipt": {
+          "axle_id": "ax3",
+          "installed_sensor_revision": 4,
+          "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53",
+          "plan_generation": 1,
+          "plan_id": "d5334b07a4a2bb4948fcda60d0ffe6da08f83f6ecd3b30af8c2f64fc51bb8969",
+          "receipt_id": "8713d5cbbe118b927c81c2f5b0a38cbf4d6f7274a4eba02b80015d4f8e8be13b",
+          "train_id": "K58"
+        }
+      },
+      "case": "apply-k58-inspection-stop-g1",
+      "expected_reason": "work-order-applied",
+      "ok": true,
+      "request": {
+        "axle_id": "ax3",
+        "installed_sensor_revision": 4,
+        "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53",
+        "plan_generation": 1,
+        "train_id": "K58"
+      }
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "order_id": "5a2e5f94514389a447e80f745a6003a8351772d9ee6611d118f6ddbc364d991d",
+        "reason": "order-already-consumed",
+        "receipt": null
+      },
+      "case": "repeat-k41-g1",
+      "expected_reason": "order-already-consumed",
+      "ok": true,
+      "request": {
+        "axle_id": "ax2",
+        "installed_sensor_revision": 4,
+        "order_id": "5a2e5f94514389a447e80f745a6003a8351772d9ee6611d118f6ddbc364d991d",
+        "plan_generation": 1,
+        "train_id": "K41"
+      }
+    }
+  ],
+  "dispatch_contrast_generation_two": [
+    {
+      "actual": {
+        "accepted": false,
+        "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53",
+        "reason": "plan-superseded",
+        "receipt": null
+      },
+      "case": "old-g1-k58-stop-after-new-plan",
+      "expected_reason": "plan-superseded",
+      "ok": true,
+      "request": {
+        "axle_id": "ax3",
+        "installed_sensor_revision": 4,
+        "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53",
+        "plan_generation": 1,
+        "train_id": "K58"
+      }
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "order_id": "5a2e5f94514389a447e80f745a6003a8351772d9ee6611d118f6ddbc364d991d",
+        "reason": "plan-superseded",
+        "receipt": null
+      },
+      "case": "old-g1-k41-limit-after-new-plan",
+      "expected_reason": "plan-superseded",
+      "ok": true,
+      "request": {
+        "axle_id": "ax2",
+        "installed_sensor_revision": 4,
+        "order_id": "5a2e5f94514389a447e80f745a6003a8351772d9ee6611d118f6ddbc364d991d",
+        "plan_generation": 1,
+        "train_id": "K41"
+      }
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "order_id": "c17ba5cb94aa4f39e960281a964a0595d88be797a66e137e2b3c88043694851c",
+        "reason": "stale-sensor-revision",
+        "receipt": null
+      },
+      "case": "g2-k58-stale-field-revision",
+      "expected_reason": "stale-sensor-revision",
+      "ok": true,
+      "request": {
+        "axle_id": "ax3",
+        "installed_sensor_revision": 7,
+        "order_id": "c17ba5cb94aa4f39e960281a964a0595d88be797a66e137e2b3c88043694851c",
+        "plan_generation": 2,
+        "train_id": "K58"
+      }
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "order_id": "e6805a3869dc82adbf01647d54ea378df30b28f8e119a1c4a92982f84f8c5db0",
+        "reason": "wrong-axle-scope",
+        "receipt": null
+      },
+      "case": "g2-k27-wrong-axle",
+      "expected_reason": "wrong-axle-scope",
+      "ok": true,
+      "request": {
+        "axle_id": "ax3",
+        "installed_sensor_revision": 4,
+        "order_id": "e6805a3869dc82adbf01647d54ea378df30b28f8e119a1c4a92982f84f8c5db0",
+        "plan_generation": 2,
+        "train_id": "K58"
+      }
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "order_id": "3c527d5fe4d908072accc03245fdc41280dc44bdc4f7a81860b4ce4d9924aa4d",
+        "reason": "plan-generation-mismatch",
+        "receipt": null
+      },
+      "case": "g2-k41-request-with-old-generation",
+      "expected_reason": "plan-generation-mismatch",
+      "ok": true,
+      "request": {
+        "axle_id": "ax2",
+        "installed_sensor_revision": 4,
+        "order_id": "3c527d5fe4d908072accc03245fdc41280dc44bdc4f7a81860b4ce4d9924aa4d",
+        "plan_generation": 1,
+        "train_id": "K41"
+      }
+    },
+    {
+      "actual": {
+        "accepted": true,
+        "order_id": "e6805a3869dc82adbf01647d54ea378df30b28f8e119a1c4a92982f84f8c5db0",
+        "reason": "work-order-applied",
+        "receipt": {
+          "axle_id": "ax1",
+          "installed_sensor_revision": 4,
+          "order_id": "e6805a3869dc82adbf01647d54ea378df30b28f8e119a1c4a92982f84f8c5db0",
+          "plan_generation": 2,
+          "plan_id": "fb6bf19bfd604c4a9d0034cdbc42ac4bc2ccb1b3f1347ce23db3dda4ba9fb1c2",
+          "receipt_id": "fb0249075080d93738909bfc2a7ee4d8e34d199fd420b3a5c01d8e1703b224c3",
+          "train_id": "K27"
+        }
+      },
+      "case": "apply-g2-k27-calibration",
+      "expected_reason": "work-order-applied",
+      "ok": true,
+      "request": {
+        "axle_id": "ax1",
+        "installed_sensor_revision": 4,
+        "order_id": "e6805a3869dc82adbf01647d54ea378df30b28f8e119a1c4a92982f84f8c5db0",
+        "plan_generation": 2,
+        "train_id": "K27"
+      }
+    },
+    {
+      "actual": {
+        "accepted": true,
+        "order_id": "3c527d5fe4d908072accc03245fdc41280dc44bdc4f7a81860b4ce4d9924aa4d",
+        "reason": "work-order-applied",
+        "receipt": {
+          "axle_id": "ax2",
+          "installed_sensor_revision": 4,
+          "order_id": "3c527d5fe4d908072accc03245fdc41280dc44bdc4f7a81860b4ce4d9924aa4d",
+          "plan_generation": 2,
+          "plan_id": "fb6bf19bfd604c4a9d0034cdbc42ac4bc2ccb1b3f1347ce23db3dda4ba9fb1c2",
+          "receipt_id": "765225f0233e2d3eed5de568af4ab8d0b25c3f64ec16505f4b4a23b9a8b68173",
+          "train_id": "K41"
+        }
+      },
+      "case": "apply-g2-k41-60",
+      "expected_reason": "work-order-applied",
+      "ok": true,
+      "request": {
+        "axle_id": "ax2",
+        "installed_sensor_revision": 4,
+        "order_id": "3c527d5fe4d908072accc03245fdc41280dc44bdc4f7a81860b4ce4d9924aa4d",
+        "plan_generation": 2,
+        "train_id": "K41"
+      }
+    },
+    {
+      "actual": {
+        "accepted": true,
+        "order_id": "c17ba5cb94aa4f39e960281a964a0595d88be797a66e137e2b3c88043694851c",
+        "reason": "work-order-applied",
+        "receipt": {
+          "axle_id": "ax3",
+          "installed_sensor_revision": 4,
+          "order_id": "c17ba5cb94aa4f39e960281a964a0595d88be797a66e137e2b3c88043694851c",
+          "plan_generation": 2,
+          "plan_id": "fb6bf19bfd604c4a9d0034cdbc42ac4bc2ccb1b3f1347ce23db3dda4ba9fb1c2",
+          "receipt_id": "13fd6353b2e59abf1fdb5770fcf112f864ad3c646d997fb626d69451690c6565",
+          "train_id": "K58"
+        }
+      },
+      "case": "apply-g2-k58-calibration",
+      "expected_reason": "work-order-applied",
+      "ok": true,
+      "request": {
+        "axle_id": "ax3",
+        "installed_sensor_revision": 4,
+        "order_id": "c17ba5cb94aa4f39e960281a964a0595d88be797a66e137e2b3c88043694851c",
+        "plan_generation": 2,
+        "train_id": "K58"
+      }
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "order_id": "c17ba5cb94aa4f39e960281a964a0595d88be797a66e137e2b3c88043694851c",
+        "reason": "order-already-consumed",
+        "receipt": null
+      },
+      "case": "repeat-g2-k58",
+      "expected_reason": "order-already-consumed",
+      "ok": true,
+      "request": {
+        "axle_id": "ax3",
+        "installed_sensor_revision": 4,
+        "order_id": "c17ba5cb94aa4f39e960281a964a0595d88be797a66e137e2b3c88043694851c",
+        "plan_generation": 2,
+        "train_id": "K58"
+      }
+    }
+  ],
+  "early_intake": {
+    "digest": "0d1ef70bb8ff4ea036a2b9231d6fa56de5e84bcc8146a83f72bc44a85f3e9282",
+    "inserted": 11,
+    "rejected": [],
+    "replayed": 1
+  },
+  "generation_one": {
+    "orders": [
+      {
+        "kind": "calibration",
+        "order_id": "244d3a8edb7cd59e30192be2213321a248318a38ecac381eccb650ac5d34a4cf",
+        "plan_id": "d5334b07a4a2bb4948fcda60d0ffe6da08f83f6ecd3b30af8c2f64fc51bb8969",
+        "section_id": "Donghuan-line-7",
+        "sensor_revision": 4,
+        "sequence": 1,
+        "speed_limit": null,
+        "status": "open",
+        "target": "K27/ax1"
+      },
+      {
+        "kind": "axle-speed-limit",
+        "order_id": "5a2e5f94514389a447e80f745a6003a8351772d9ee6611d118f6ddbc364d991d",
+        "plan_id": "d5334b07a4a2bb4948fcda60d0ffe6da08f83f6ecd3b30af8c2f64fc51bb8969",
+        "section_id": "Donghuan-line-7",
+        "sensor_revision": 4,
+        "sequence": 2,
+        "speed_limit": 60,
+        "status": "open",
+        "target": "K41/ax2"
+      },
+      {
+        "kind": "inspection-stop",
+        "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53",
+        "plan_id": "d5334b07a4a2bb4948fcda60d0ffe6da08f83f6ecd3b30af8c2f64fc51bb8969",
+        "section_id": "Donghuan-line-7",
+        "sensor_revision": 4,
+        "sequence": 3,
+        "speed_limit": null,
+        "status": "open",
+        "target": "K58/ax3"
+      }
+    ],
+    "plan": {
+      "actions": [
+        {
+          "kind": "calibration",
+          "reason": "paired-residual-identifies-sensor-drift",
+          "speed_limit": null,
+          "target": "K27/ax1"
+        },
+        {
+          "kind": "axle-speed-limit",
+          "reason": "independent-retest-above-hot-threshold",
+          "speed_limit": 60,
+          "target": "K41/ax2"
+        },
+        {
+          "kind": "inspection-stop",
+          "reason": "blind-interval-insufficient-retest-requires-inspection-and-stop",
+          "speed_limit": null,
+          "target": "K58/ax3"
+        }
+      ],
+      "active": true,
+      "blind": [
+        "K58/ax3"
+      ],
+      "diagnosis_digest": "214c0676862644d250aee61d44091ddf9228f73fe2e40ab5ed464237f5b4f804",
+      "generation": 1,
+      "mode": "per-axle-blind",
+      "plan_id": "d5334b07a4a2bb4948fcda60d0ffe6da08f83f6ecd3b30af8c2f64fc51bb8969",
+      "policy_version": "per-axle-v1",
+      "rule_version": 1,
+      "section_id": "Donghuan-line-7",
+      "section_limit": null,
+      "strategy": "per-axle"
+    }
+  },
+  "generation_two": {
+    "orders": [
+      {
+        "kind": "calibration",
+        "order_id": "e6805a3869dc82adbf01647d54ea378df30b28f8e119a1c4a92982f84f8c5db0",
+        "plan_id": "fb6bf19bfd604c4a9d0034cdbc42ac4bc2ccb1b3f1347ce23db3dda4ba9fb1c2",
+        "section_id": "Donghuan-line-7",
+        "sensor_revision": 4,
+        "sequence": 4,
+        "speed_limit": null,
+        "status": "open",
+        "target": "K27/ax1"
+      },
+      {
+        "kind": "axle-speed-limit",
+        "order_id": "3c527d5fe4d908072accc03245fdc41280dc44bdc4f7a81860b4ce4d9924aa4d",
+        "plan_id": "fb6bf19bfd604c4a9d0034cdbc42ac4bc2ccb1b3f1347ce23db3dda4ba9fb1c2",
+        "section_id": "Donghuan-line-7",
+        "sensor_revision": 4,
+        "sequence": 5,
+        "speed_limit": 60,
+        "status": "open",
+        "target": "K41/ax2"
+      },
+      {
+        "kind": "calibration",
+        "order_id": "c17ba5cb94aa4f39e960281a964a0595d88be797a66e137e2b3c88043694851c",
+        "plan_id": "fb6bf19bfd604c4a9d0034cdbc42ac4bc2ccb1b3f1347ce23db3dda4ba9fb1c2",
+        "section_id": "Donghuan-line-7",
+        "sensor_revision": 4,
+        "sequence": 6,
+        "speed_limit": null,
+        "status": "open",
+        "target": "K58/ax3"
+      }
+    ],
+    "plan": {
+      "actions": [
+        {
+          "kind": "calibration",
+          "reason": "paired-residual-identifies-sensor-drift",
+          "speed_limit": null,
+          "target": "K27/ax1"
+        },
+        {
+          "kind": "axle-speed-limit",
+          "reason": "independent-retest-above-hot-threshold",
+          "speed_limit": 60,
+          "target": "K41/ax2"
+        },
+        {
+          "kind": "calibration",
+          "reason": "paired-residual-identifies-sensor-drift",
+          "speed_limit": null,
+          "target": "K58/ax3"
+        }
+      ],
+      "active": true,
+      "blind": [],
+      "diagnosis_digest": "f283036ef60fd67059d36180512e894c3e7732d5e6c07cc61be1f131834e8e93",
+      "generation": 2,
+      "mode": "per-axle",
+      "plan_id": "fb6bf19bfd604c4a9d0034cdbc42ac4bc2ccb1b3f1347ce23db3dda4ba9fb1c2",
+      "policy_version": "per-axle-v1",
+      "rule_version": 1,
+      "section_id": "Donghuan-line-7",
+      "section_limit": null,
+      "strategy": "per-axle"
+    }
+  },
+  "open_superseded_probe": {
+    "all_checks": true,
+    "cases": [
+      {
+        "actual": {
+          "accepted": false,
+          "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53",
+          "reason": "plan-superseded",
+          "receipt": null
+        },
+        "case": "open-old-plan-stop-after-supersession",
+        "expected_reason": "plan-superseded",
+        "ok": true,
+        "request": {
+          "axle_id": "ax3",
+          "installed_sensor_revision": 4,
+          "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53",
+          "plan_generation": 1,
+          "train_id": "K58"
+        }
+      },
+      {
+        "actual": {
+          "accepted": true,
+          "order_id": "c17ba5cb94aa4f39e960281a964a0595d88be797a66e137e2b3c88043694851c",
+          "reason": "work-order-applied",
+          "receipt": {
+            "axle_id": "ax3",
+            "installed_sensor_revision": 4,
+            "order_id": "c17ba5cb94aa4f39e960281a964a0595d88be797a66e137e2b3c88043694851c",
+            "plan_generation": 2,
+            "plan_id": "fb6bf19bfd604c4a9d0034cdbc42ac4bc2ccb1b3f1347ce23db3dda4ba9fb1c2",
+            "receipt_id": "13fd6353b2e59abf1fdb5770fcf112f864ad3c646d997fb626d69451690c6565",
+            "train_id": "K58"
+          }
+        },
+        "case": "current-new-calibration-accepted",
+        "expected_reason": "work-order-applied",
+        "ok": true,
+        "request": {
+          "axle_id": "ax3",
+          "installed_sensor_revision": 4,
+          "order_id": "c17ba5cb94aa4f39e960281a964a0595d88be797a66e137e2b3c88043694851c",
+          "plan_generation": 2,
+          "train_id": "K58"
+        }
+      },
+      {
+        "actual": {
+          "accepted": false,
+          "order_id": "3c527d5fe4d908072accc03245fdc41280dc44bdc4f7a81860b4ce4d9924aa4d",
+          "reason": "plan-generation-mismatch",
+          "receipt": null
+        },
+        "case": "current-order-with-old-request-generation",
+        "expected_reason": "plan-generation-mismatch",
+        "ok": true,
+        "request": {
+          "axle_id": "ax2",
+          "installed_sensor_revision": 4,
+          "order_id": "3c527d5fe4d908072accc03245fdc41280dc44bdc4f7a81860b4ce4d9924aa4d",
+          "plan_generation": 1,
+          "train_id": "K41"
+        }
+      },
+      {
+        "actual": {
+          "accepted": false,
+          "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53",
+          "reason": "plan-superseded",
+          "receipt": null
+        },
+        "case": "old-stop-still-open-and-still-superseded",
+        "expected_reason": "plan-superseded",
+        "ok": true,
+        "request": {
+          "axle_id": "ax3",
+          "installed_sensor_revision": 4,
+          "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53",
+          "plan_generation": 1,
+          "train_id": "K58"
+        }
+      }
+    ],
+    "generation_one": 1,
+    "generation_two": 2
+  },
+  "ordering_invariance": {
+    "all_equal": true,
+    "patterns": {
+      "early-batch-then-supplement-singletons": {
+        "complete": true,
+        "equal_to_single_batch": true,
+        "states": {
+          "K27/ax1": "sensor-drift",
+          "K41/ax2": "bearing-hot",
+          "K58/ax3": "sensor-drift"
+        },
+        "uncertain": []
+      },
+      "full-resend": {
+        "complete": true,
+        "equal_to_single_batch": true,
+        "states": {
+          "K27/ax1": "sensor-drift",
+          "K41/ax2": "bearing-hot",
+          "K58/ax3": "sensor-drift"
+        },
+        "uncertain": []
+      },
+      "reverse-batch": {
+        "complete": true,
+        "equal_to_single_batch": true,
+        "states": {
+          "K27/ax1": "sensor-drift",
+          "K41/ax2": "bearing-hot",
+          "K58/ax3": "sensor-drift"
+        },
+        "uncertain": []
+      },
+      "shuffled-chunks": {
+        "complete": true,
+        "equal_to_single_batch": true,
+        "states": {
+          "K27/ax1": "sensor-drift",
+          "K41/ax2": "bearing-hot",
+          "K58/ax3": "sensor-drift"
+        },
+        "uncertain": []
+      },
+      "single-batch": {
+        "complete": true,
+        "equal_to_single_batch": true,
+        "states": {
+          "K27/ax1": "sensor-drift",
+          "K41/ax2": "bearing-hot",
+          "K58/ax3": "sensor-drift"
+        },
+        "uncertain": []
+      },
+      "single-row-arrival": {
+        "complete": true,
+        "equal_to_single_batch": true,
+        "states": {
+          "K27/ax1": "sensor-drift",
+          "K41/ax2": "bearing-hot",
+          "K58/ax3": "sensor-drift"
+        },
+        "uncertain": []
+      }
+    }
+  },
+  "phase_after_supplement": {
+    "complete": true,
+    "states": {
+      "K27/ax1": "sensor-drift",
+      "K41/ax2": "bearing-hot",
+      "K58/ax3": "sensor-drift"
+    },
+    "uncertain": []
+  },
+  "phase_zero": {
+    "complete": false,
+    "isolated": [
+      {
+        "key": "k58-mask",
+        "reason": "masked"
+      }
+    ],
+    "states": {
+      "K27/ax1": "sensor-drift",
+      "K41/ax2": "bearing-hot",
+      "K58/ax3": "insufficient-retest"
+    },
+    "uncertain": [
+      "K58/ax3"
+    ]
+  },
+  "readback": {
+    "claim_count": 6,
+    "db_path": "/tmp/tmp.Ab26UR4n3I/fault-replay.db",
+    "generations": [
+      1,
+      2
+    ],
+    "measurement_count": 13,
+    "ok": true,
+    "old_and_new_orders_readable_consumed": true,
+    "order_count": 6,
+    "order_statuses": [
+      {
+        "kind": "calibration",
+        "order_id": "244d3a8edb7cd59e30192be2213321a248318a38ecac381eccb650ac5d34a4cf",
+        "plan_generation": 1,
+        "status": "consumed",
+        "target": "K27/ax1"
+      },
+      {
+        "kind": "axle-speed-limit",
+        "order_id": "5a2e5f94514389a447e80f745a6003a8351772d9ee6611d118f6ddbc364d991d",
+        "plan_generation": 1,
+        "status": "consumed",
+        "target": "K41/ax2"
+      },
+      {
+        "kind": "inspection-stop",
+        "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53",
+        "plan_generation": 1,
+        "status": "consumed",
+        "target": "K58/ax3"
+      },
+      {
+        "kind": "calibration",
+        "order_id": "e6805a3869dc82adbf01647d54ea378df30b28f8e119a1c4a92982f84f8c5db0",
+        "plan_generation": 2,
+        "status": "consumed",
+        "target": "K27/ax1"
+      },
+      {
+        "kind": "axle-speed-limit",
+        "order_id": "3c527d5fe4d908072accc03245fdc41280dc44bdc4f7a81860b4ce4d9924aa4d",
+        "plan_generation": 2,
+        "status": "consumed",
+        "target": "K41/ax2"
+      },
+      {
+        "kind": "calibration",
+        "order_id": "c17ba5cb94aa4f39e960281a964a0595d88be797a66e137e2b3c88043694851c",
+        "plan_generation": 2,
+        "status": "consumed",
+        "target": "K58/ax3"
+      }
+    ],
+    "plan_count": 2,
+    "plan_modes": [
+      {
+        "active": true,
+        "generation": 1,
+        "mode": "per-axle-blind",
+        "strategy": "per-axle"
+      },
+      {
+        "active": true,
+        "generation": 2,
+        "mode": "per-axle",
+        "strategy": "per-axle"
+      }
+    ],
+    "receipt_checks": [
+      {
+        "ok": true,
+        "order_id": "244d3a8edb7cd59e30192be2213321a248318a38ecac381eccb650ac5d34a4cf"
+      },
+      {
+        "ok": true,
+        "order_id": "5a2e5f94514389a447e80f745a6003a8351772d9ee6611d118f6ddbc364d991d"
+      },
+      {
+        "ok": true,
+        "order_id": "69c31393a06b5b9b2de72944a50dd7c1dea236cd8fa77c426db68b2c450b6d53"
+      },
+      {
+        "ok": true,
+        "order_id": "e6805a3869dc82adbf01647d54ea378df30b28f8e119a1c4a92982f84f8c5db0"
+      },
+      {
+        "ok": true,
+        "order_id": "3c527d5fe4d908072accc03245fdc41280dc44bdc4f7a81860b4ce4d9924aa4d"
+      },
+      {
+        "ok": true,
+        "order_id": "c17ba5cb94aa4f39e960281a964a0595d88be797a66e137e2b3c88043694851c"
+      }
+    ]
+  },
+  "rule_version": 1,
+  "section_id": "Donghuan-line-7",
+  "selected_strategy": "per-axle",
+  "strategy_label": "per-axle-targeted",
+  "strategy_rule_version": "per-axle-v1",
+  "supplement_intake": {
+    "first": {
+      "digest": "9e44ef46688fe1f81337bddc3a13dec57662d323c0aad79254388c829e03631e",
+      "inserted": 2,
+      "replayed": 0
+    },
+    "full_resend": {
+      "digest": "9e44ef46688fe1f81337bddc3a13dec57662d323c0aad79254388c829e03631e",
+      "inserted": 0,
+      "replayed": 2
+    }
+  },
+  "temporary_database": false,
+  "timeline": []
+}

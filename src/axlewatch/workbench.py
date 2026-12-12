@@ -3,7 +3,14 @@ from decimal import Decimal
 from typing import Any, Iterable
 
 from .paired_analysis import AnalysisPolicy, DiagnosisReport, analyze_pairs
-from .response_policy import ResponsePlan, plan_complete_response
+from .response_policy import (
+    STRATEGY_COMPLETE,
+    STRATEGY_PER_AXLE,
+    ResponsePlan,
+    effective_speed_limits,
+    plan_complete_response,
+    plan_per_axle_response,
+)
 from .runlog_ingest import Measurement, normalize_runlog
 from .sensor_catalog import AxleCatalog
 from .signal_dispatch import DispatchRequest, dispatch_workorder
@@ -12,6 +19,8 @@ from .workorder_store import WorkOrderStore
 
 
 DEFAULT_SENSORS = {"K27/ax1": 4, "K41/ax2": 4, "K58/ax3": 4}
+
+RESPONSE_STRATEGIES = (STRATEGY_COMPLETE, STRATEGY_PER_AXLE)
 
 
 class Workbench:
@@ -108,23 +117,44 @@ class Workbench:
             int(self.configuration()["rule_version"]),
         )
 
-    def issue(self) -> dict[str, Any]:
+    def plan_for_strategy(self, strategy: str = STRATEGY_COMPLETE) -> ResponsePlan:
+        """Build the current plan for a named response strategy.
+
+        ``complete`` is the legacy all-targets-required plan. ``per-axle`` is
+        the selected blind-zone strategy: every diagnosed target receives its
+        own bounded action, including an inspection-stop for a blind axle.
+        """
         diagnosis = self.diagnose()
-        plan = plan_complete_response(
-            diagnosis,
-            int(self.configuration()["rule_version"]),
+        rule_version = int(self.configuration()["rule_version"])
+        if strategy == STRATEGY_COMPLETE:
+            return plan_complete_response(diagnosis, rule_version)
+        if strategy == STRATEGY_PER_AXLE:
+            return plan_per_axle_response(diagnosis, rule_version)
+        raise ValueError(
+            f"unsupported response strategy: {strategy!r}; "
+            f"expected one of {','.join(RESPONSE_STRATEGIES)}"
         )
+
+    def issue(self, strategy: str = STRATEGY_COMPLETE) -> dict[str, Any]:
+        diagnosis = self.diagnose()
+        plan = self.plan_for_strategy(strategy)
         result = issue_response(
             self.store,
             self.configuration()["section_id"],
             plan,
             self.catalog(),
         )
+        current = self.store.current_executable_plan(
+            self.configuration()["section_id"]
+        )
         return {
             **result.payload(),
+            "strategy": strategy,
             "diagnosis": diagnosis.payload(),
             "plan_active": plan.active,
             "blind": list(plan.blind),
+            "current_generation": current.generation if current is not None else None,
+            "effective_speed_limits": effective_speed_limits(plan),
         }
 
     def dispatch(
@@ -150,6 +180,42 @@ class Workbench:
     def plans(self) -> list[dict[str, Any]]:
         return [plan.view() for plan in self.store.plans()]
 
+    def signal_state(self) -> dict[str, Any]:
+        """The single source of truth for what automatic signals may do now.
+
+        Only orders bound to the newest executable plan of the section and
+        still ``open`` are enforceable. Orders of superseded plans and consumed
+        orders remain in history but are not returned as enforceable.
+        """
+        section_id = self.configuration()["section_id"]
+        current = self.store.current_executable_plan(section_id)
+        if current is None:
+            return {
+                "section_id": section_id,
+                "current_plan_id": None,
+                "current_generation": None,
+                "strategy": None,
+                "mode": None,
+                "effective_speed_limits": {},
+                "enforceable_orders": [],
+                "claims": [claim.payload() for claim in self.store.claims()],
+            }
+        current_orders = self.store.orders(current.plan_id)
+        enforceable = [
+            order.payload() for order in current_orders if order.status == "open"
+        ]
+        return {
+            "section_id": section_id,
+            "current_plan_id": current.plan_id,
+            "current_generation": current.generation,
+            "strategy": current.payload.get("strategy", STRATEGY_COMPLETE),
+            "mode": current.mode,
+            "effective_speed_limits": _effective_limits_from_payload(current.payload),
+            "enforceable_orders": enforceable,
+            "current_orders": [order.payload() for order in current_orders],
+            "claims": [claim.payload() for claim in self.store.claims()],
+        }
+
     def status(self) -> dict[str, Any]:
         return {
             "configuration": self.configuration(),
@@ -157,6 +223,7 @@ class Workbench:
             "plans": self.plans(),
             "orders": self.orders(),
             "claims": [claim.payload() for claim in self.store.claims()],
+            "signals": self.signal_state(),
         }
 
     def snapshot(self) -> dict[str, Any]:
@@ -232,6 +299,20 @@ def _row(
         "sensor_revision": 4,
         "evidence_revision": evidence_revision,
     }
+
+
+def _effective_limits_from_payload(plan_payload: dict[str, Any]) -> dict[str, int]:
+    """Compute strictest per-target speed from a persisted plan payload."""
+    limits: dict[str, int] = {}
+    for action in plan_payload.get("actions", ()):  # type: ignore[union-attr]
+        limit = action.get("speed_limit")
+        if limit is None:
+            continue
+        target = action["target"]
+        limit = int(limit)
+        if target not in limits or limit < limits[target]:
+            limits[target] = limit
+    return limits
 
 
 def measurement_payload(rows: Iterable[Measurement]) -> list[dict[str, Any]]:

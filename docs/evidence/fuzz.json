@@ -1,0 +1,12 @@
+{
+  "all_checks": true,
+  "record_count": 12,
+  "reorder_equal": true,
+  "residual_shift_equal": true,
+  "seed": 11,
+  "states": {
+    "K27/ax1": "sensor-drift",
+    "K41/ax2": "bearing-hot",
+    "K58/ax3": "sensor-drift"
+  }
+}

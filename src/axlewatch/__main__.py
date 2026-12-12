@@ -2,9 +2,11 @@
 import argparse
 import json
 from math import ceil
+import sys
 import time
 import tracemalloc
 
+from .blind_chain import run_fault_replay
 from .http_api import make_server
 from .replay import replay_probe
 from .workbench import DEFAULT_SENSORS, Workbench, demo_payload
@@ -84,6 +86,13 @@ def command_bench(sample_count, runs):
     })
 
 
+def command_fault_replay(database):
+    """Run the selected per-axle blind-zone chain with dispatch contrasts."""
+    report = run_fault_replay(database)
+    emit(report)
+    return 0 if report.get("all_checks") else 1
+
+
 def command_serve(database, host, port):
     with Workbench(database) as workbench:
         server = make_server(workbench, host, port)
@@ -108,23 +117,39 @@ def parser():
     fuzz = sub.add_parser("fuzz", help="replay shuffled paired temperatures")
     fuzz.add_argument("--seed", type=int, default=11)
     fuzz.add_argument("--turns", type=int, default=16)
+    fault = sub.add_parser(
+        "fault-replay",
+        help="run the per-axle blind-zone chain, dispatch contrasts, and SQLite read-back",
+    )
+    fault.add_argument(
+        "--db",
+        default=None,
+        help="SQLite path (default: a fresh temporary database under /tmp)",
+    )
     serve = sub.add_parser("serve", help="serve the JSON API")
     serve.add_argument("--host", default="127.0.0.1")
     serve.add_argument("--port", type=int, default=24424)
     return root
 
 
-def main(argv=None):
+def main(argv=None) -> int:
     args = parser().parse_args(argv)
     if args.command in {"demo", "run"}:
         command_demo(args.db)
-    elif args.command == "bench":
+        return 0
+    if args.command == "bench":
         command_bench(args.samples, args.runs)
-    elif args.command == "fuzz":
+        return 0
+    if args.command == "fuzz":
         emit(replay_probe(args.seed, args.turns))
-    elif args.command == "serve":
+        return 0
+    if args.command == "fault-replay":
+        return command_fault_replay(args.db)
+    if args.command == "serve":
         command_serve(args.db, args.host, args.port)
+        return 0
+    return 2
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

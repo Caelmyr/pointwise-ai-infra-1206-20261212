@@ -192,6 +192,15 @@ class WorkOrderStore:
         ]
         return rows[-1] if rows else None
 
+    def current_executable_plan(self, section_id: str) -> StoredPlan | None:
+        """Newest plan in the section that may authorize automatic dispatch.
+
+        A later issued plan (new generation) supersedes every earlier plan,
+        including earlier active plans whose orders remain in history.
+        Withheld plans never authorize orders.
+        """
+        return self.active_plan(section_id)
+
     def insert_order(self, order: WorkOrder) -> WorkOrder:
         with self.transaction() as connection:
             prior = connection.execute(

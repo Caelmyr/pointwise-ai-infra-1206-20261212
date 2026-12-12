@@ -1,0 +1,23 @@
+HTTP chain smoke against http://127.0.0.1:24439
+  [PASS] phase0 blind                    expected=K58/ax3                          actual=K58/ax3
+  [PASS] g1 issued                       expected=3                                actual=3
+  [PASS] g1 mode                         expected=per-axle-blind                   actual=per-axle-blind
+  [PASS] http wrong axle                 expected=wrong-axle-scope                 actual=wrong-axle-scope
+  [PASS] http stale revision             expected=stale-sensor-revision            actual=stale-sensor-revision
+  [PASS] http K58 stop applied           expected=work-order-applied               actual=work-order-applied
+  [PASS] http repeat                     expected=order-already-consumed           actual=order-already-consumed
+  [PASS] g2 mode                         expected=per-axle                         actual=per-axle
+  [PASS] g2 K58 order kind               expected=calibration                      actual=calibration
+  [PASS] g2 K41 limit                    expected=60                               actual=60
+  [PASS] http old generation superseded  expected=plan-superseded                  actual=plan-superseded
+  [PASS] http generation mismatch        expected=plan-generation-mismatch         actual=plan-generation-mismatch
+  [PASS] signals current generation      expected=2                                actual=2
+  [PASS] signals enforceable targets     expected=K27/ax1,K41/ax2,K58/ax3          actual=K27/ax1,K41/ax2,K58/ax3
+  [PASS] signals K41 effective limit     expected=60                               actual=60
+  [PASS] http apply g2 K27/ax1           expected=work-order-applied               actual=work-order-applied
+  [PASS] http apply g2 K41/ax2           expected=work-order-applied               actual=work-order-applied
+  [PASS] http apply g2 K58/ax3           expected=work-order-applied               actual=work-order-applied
+  [PASS] signals empty after all applied expected=0                                actual=0
+  [PASS] signals receipts persisted      expected=4                                actual=4
+
+All 20 HTTP chain checks passed.

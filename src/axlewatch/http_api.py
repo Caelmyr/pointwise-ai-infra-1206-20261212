@@ -13,6 +13,7 @@ ROUTES = [
     {"method": "GET", "path": "/v1/status"},
     {"method": "GET", "path": "/v1/diagnosis"},
     {"method": "GET", "path": "/v1/orders"},
+    {"method": "GET", "path": "/v1/signals"},
     {"method": "POST", "path": "/v1/config"},
     {"method": "POST", "path": "/v1/readings"},
     {"method": "POST", "path": "/v1/plans/issue"},
@@ -41,6 +42,8 @@ def handle_api(
         if method == "GET" and path == "/v1/orders":
             query = parse_qs(parsed.query)
             return 200, {"items": workbench.orders(query.get("plan_id", [None])[0])}
+        if method == "GET" and path == "/v1/signals":
+            return 200, workbench.signal_state()
         if method == "POST" and path == "/v1/config":
             return 200, workbench.configure(
                 section_id=str(body["section_id"]),
@@ -59,7 +62,8 @@ def handle_api(
                 raise ValueError("readings must be a list")
             return 200, workbench.ingest(rows)
         if method == "POST" and path == "/v1/plans/issue":
-            return 200, workbench.issue()
+            strategy = str(body.get("strategy", "complete"))
+            return 200, workbench.issue(strategy=strategy)
         if method == "POST" and path == "/v1/dispatch":
             return 200, workbench.dispatch(
                 str(body["order_id"]),

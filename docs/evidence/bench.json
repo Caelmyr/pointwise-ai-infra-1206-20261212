@@ -1,0 +1,8 @@
+{
+  "linear_baseline_ok": true,
+  "p95_milliseconds": 508.057,
+  "peak_memory_bytes": 2021980,
+  "runs": 3,
+  "samples": 2000,
+  "throughput_samples_per_second": 1393.93
+}

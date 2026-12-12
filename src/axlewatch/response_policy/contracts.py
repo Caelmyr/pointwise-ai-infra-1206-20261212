@@ -31,6 +31,7 @@ class ResponsePlan:
     policy_version: str
     rule_version: int
     section_limit: int | None = None
+    strategy: str = "complete"
 
     def payload(self) -> dict[str, Any]:
         return {
@@ -42,6 +43,7 @@ class ResponsePlan:
             "policy_version": self.policy_version,
             "rule_version": self.rule_version,
             "section_limit": self.section_limit,
+            "strategy": self.strategy,
         }
 
     def digest(self) -> str:
